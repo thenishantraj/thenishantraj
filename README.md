@@ -81,6 +81,5 @@
 <div align="center">
 
 **Let's build scalable backend systems & intelligent AI products together!**  
-![Profile Views](https://visitor-badge-deno.deno.dev/thenishantraj.thenishantraj.svg)
 ![Profile Views](https://komarev.com/ghpvc/?username=thenishantraj&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 </div>
