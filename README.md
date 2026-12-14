@@ -1,123 +1,86 @@
-<h1 align="center">Hey, I'm Nishant Raj 👋</h1>
-<h3 align="center"> AI-ML Engineer | Full-Stack Backend Developer </h3>
+<div align="center">
+
+# Hey, I'm Nishant Raj 👋
+
+### Backend Software Engineer • AI/ML & Agentic Systems • Cloud & Security
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=535&lines=AI-ML+Specialist+with+full-stack+roots.;Agentic+AI+and+Anomaly+Detection+expert.;Optimizing+backend+latency+is+my+superpower.;SDE+at+heart%2C+DevOps+by+choice." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Backend+Engineer+(Python%2C+FastAPI%2C+Django%2C+PostgreSQL);Building+RAG+Pipelines+%26+Multi-Agent+AI+Systems;Ex-SDE+Intern+%40+Bluestock+Fintech+(30%25+Latency+Drop);Top+1%25+Young+Turks+%7C+Zscaler+ZTCA+%26+AWS+Certified" alt="Typing SVG" />
 </p>
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--nishant--raj-6366F1?style=for-the-badge&logo=netlify&logoColor=white)](https://the-nishant-raj.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishant%20Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishant-raj-82972b208/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1550%2B%20(Top%2015%25)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/the_nishant_raj/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-the__nishant__raj-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/the_nishant_raj)
+[![Gmail](https://img.shields.io/badge/Email-nishantraj6581%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nishantraj6581@gmail.com)
 
-##  About Me
-
- Final Year B.Tech student specializing in AI-ML
- Ex-SDE Intern @ Bluestock Fintech, optimized PostgreSQL by 30%
- Specialist in Agentic AI & Anomaly Detection (LifeOps AI, FraudLens AI)
- LeetCode Top 15% (1550+ Rating) & Naukri Campus AIR 279 (Top 1%)
- AWS Certified with 20+ Hackathon finals experience
- Skilled in building scalable APIs and multi-agent systems
-
----
-
-##  Real Work I’ve Done
-
--  Built **LifeOps AI**—a multi-agent life OS
--  Developed **FraudLens AI** for forensic audits
--  Optimized **PostgreSQL latency** and built IPO processing APIs
--  Created **SkyDraw**—real-time air canvas using OpenCV
--  Designed **FarmFusion-AI** for crop yield predictions
--  Deployed scalable apps using **AWS EC2, NGINX, and Gunicorn**
-  
-
-###  Connect with Me:
-<div align="center">
-  <a href="https://www.linkedin.com/in/the-nishant-raj-82972b208/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/thenishantraj" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="mailto:nishantraj6581@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://the-nishant-raj.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-  </a>
 </div>
 
-<br />
+---
 
+## 👨‍💻 About Me
+
+- 🎓 **B.Tech in Computer Science & Engineering (AI-ML)** — Techno Main Salt Lake, Kolkata (`2023 – 2026`)
+- 💼 **Ex-SDE Intern @ Bluestock Fintech** — Engineered Django REST Framework APIs, indexed PostgreSQL (**30% latency reduction**), and deployed on **AWS EC2 (NGINX + Gunicorn)**
+- 🤖 **AI & Backend Builder** — Experienced in **FastAPI, Django, RAG (FAISS + LangChain), CrewAI Multi-Agent Orchestration, and ML Anomaly Detection**
+- 🔐 **Certifications & Internships** — **Zscaler Zero Trust Associate (ZTCA)**, **AWS Academy Cloud Architecting & Foundations**, **Siemens Data Science (Grade O)**, **Google AI-ML**, and **IBM ML/Data Analysis**
+- 🏆 **Competitive & Hackathons** — **Top 1% (99+ percentile)** in Naukri Campus Young Turks (500K+ candidates), **1550+ LeetCode** (500+ problems), and national hackathon participant at **IIT Madras, IIT Bombay & IIT Kharagpur**
 
 ---
- *Code, Innovate, and Keep Learning!*  
 
-#  Technical Arsenal
+## 🚀 Featured Engineering Work
 
-<br>
+| Project | Domain | Core Tech Stack | Highlights |
+|---|---|---|---|
+| **[IntellectPDF](https://github.com/thenishantraj/IntellectPDF)** | GenAI / RAG | `Python`, `LangChain`, `FAISS`, `HuggingFace`, `Gemini`, `ReportLab` | Multi-PDF semantic retrieval with page-level citations, SWOT/risk audits & PDF export |
+| **[LifeOps AI v2.0](https://github.com/thenishantraj/lifeops-ai-v2)** | Multi-Agent AI | `CrewAI`, `LangChain`, `Gemini`, `Streamlit`, `SQLAlchemy`, `Plotly` | Autonomous 4-agent orchestration with custom tools & cross-domain validation |
+| **[FraudLens AI](https://github.com/thenishantraj/fraudlens-ai)** | ML / Security | `Scikit-learn`, `Isolation Forest`, `TF-IDF`, `Streamlit`, `Plotly` | Procurement fraud & duplicate tender detection with z-score explainability |
+| **[Automated Attendance](https://github.com/thenishantraj/Automated-Attendance-Management-System)** | Backend + Mobile | `FastAPI`, `MongoDB`, `JWT`, `bcrypt`, `OpenCV`, `Kotlin Android` | Multi-factor facial recognition, GPS geofencing, OTP & RBAC session security |
+| **[Job Sniper Agent](https://github.com/thenishantraj/job-sniper-agent)** | Cloud Automation | `Python`, `GitHub Actions`, `Workday/ATS APIs`, `JobSpy`, `Telegram` | Serverless multi-portal job intelligence scanning 929+ employers on cloud cron |
+| **[VoyageAI](https://github.com/thenishantraj/voyageai)** | XAI / RecSys | `Python`, `Gemini`, `NumPy`, `Pandas`, `Plotly` | Travel DNA profiler & weighted geometric-mean confidence scoring engine |
+
+---
+
+## 🛠️ Technical Arsenal
 
 <div align="center">
-  <table style="border: none; border-collapse: collapse; width: 100%; max-width: 900px;">
-    <tr>
-      <td align="center" style="border: 2px solid #E0E0E0; border-radius: 12px; padding: 30px; background: rgba(255,255,255,0.8); box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 48%;">
-        <p align="center">
-          <img src="https://img.shields.io/badge/Frontend-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="28" alt="Frontend Badge" />
-        </p>
-        <br>
-        <p align="center">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" height="60" alt="html5" title="HTML5" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="60" height="60" alt="css3" title="CSS3" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="60" height="60" alt="javascript" title="JavaScript" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="60" height="60" alt="bootstrap" title="Bootstrap" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="60" height="60" alt="figma" title="Figma" style="margin: 0 10px;" />
-        </p>
-      </td>
-      <td style="width: 4%;"></td> <td align="center" style="border: 2px solid #E0E0E0; border-radius: 12px; padding: 30px; background: rgba(255,255,255,0.8); box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 48%;">
-        <p align="center">
-          <img src="https://img.shields.io/badge/Backend_&_DB-00599C?style=for-the-badge&logo=postgresql&logoColor=white" height="28" alt="Backend & DB Badge" />
-        </p>
-        <br>
-        <p align="center">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60" alt="python" title="Python" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="60" height="60" alt="java" title="Java" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="60" height="60" alt="django" title="Django / DRF" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="60" height="60" alt="postgresql" title="PostgreSQL" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="60" height="60" alt="sqlite" title="SQLite" style="margin: 0 10px;" />
-        </p>
-      </td>
-    </tr>
-    <tr><td colspan="3" style="height: 25px;"></td></tr> <tr>
-      <td align="center" style="border: 2px solid #E0E0E0; border-radius: 12px; padding: 30px; background: rgba(255,255,255,0.8); box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 48%;">
-        <p align="center">
-          <img src="https://img.shields.io/badge/AI_&_Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" height="28" alt="AI & ML Badge" />
-        </p>
-        <br>
-        <p align="center">
-          <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="60" height="60" alt="tensorflow" title="TensorFlow" style="margin: 0 10px;" />
-          <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="60" height="60" alt="pytorch" title="PyTorch" style="margin: 0 10px;" />
-          <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="60" height="60" alt="scikit-learn" title="Scikit-learn" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="60" height="60" alt="pandas" title="NLP & Data Science" style="margin: 0 10px;" />
-          <img src="https://streamlit.io/images/brand/streamlit-mark-color.svg" width="60" height="60" alt="streamlit" title="Streamlit" style="margin: 0 10px;" />
-        </p>
-      </td>
-      <td style="width: 4%;"></td> <td align="center" style="border: 2px solid #E0E0E0; border-radius: 12px; padding: 30px; background: rgba(255,255,255,0.8); box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 48%;">
-        <p align="center">
-          <img src="https://img.shields.io/badge/Cloud_&_DevOps-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" height="28" alt="Cloud & DevOps Badge" />
-        </p>
-        <br>
-        <p align="center">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="60" height="60" alt="aws" title="AWS (EC2/Cloud)" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="60" height="60" alt="nginx" title="NGINX" style="margin: 0 10px;" />
-          <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="60" height="60" alt="git" title="Git" style="margin: 0 10px;" />
-          <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" width="60" height="60" alt="github" title="GitHub" style="margin: 0 10px;" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="60" height="60" alt="linux" title="Linux" style="margin: 0 10px;" />
-        </p>
-      </td>
-    </tr>
-  </table>
+
+**Languages & Backend**  
+[![Backend Stack](https://skillicons.dev/icons?i=python,java,js,fastapi,django,flask,nodejs,express)](https://skillicons.dev)
+
+**AI, ML & Data Science**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-FF5A5F?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Databases, Frontend & Cloud/DevOps**  
+[![Infra Stack](https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,react,tailwind,aws,docker,nginx,git,github,linux)](https://skillicons.dev)
+
 </div>
 
-<br>
+---
 
+## 📊 GitHub & Coding Activity
 
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thenishantraj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Nishant's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thenishantraj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
 
-<!--END_SECTION:waka-->
-![views since 2023/06/14](https://visitor-badge-deno.deno.dev/thenishantraj.thenishantraj.svg)
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=thenishantraj&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+
+**Let's build scalable backend systems & intelligent AI products together!**  
+![Profile Views](https://visitor-badge-deno.deno.dev/thenishantraj.thenishantraj.svg)
+
+</div>
