@@ -9,7 +9,7 @@
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-the--nishant--raj-6366F1?style=for-the-badge&logo=netlify&logoColor=white)](https://the-nishant-raj.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishant%20Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishant-raj-82972b208/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishant%20Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thenishantraj)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1550%2B%20(Top%2015%25)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/the_nishant_raj/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-the__nishant__raj-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/the_nishant_raj)
 [![Gmail](https://img.shields.io/badge/Email-nishantraj6581%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nishantraj6581@gmail.com)
