@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Nishant Raj 👋
+# Hey, I'm Nishant Raj
 
 ### Backend Software Engineer • AI/ML & Agentic Systems • Cloud & Security
 
