@@ -5,7 +5,7 @@
 ### Backend Software Engineer • AI/ML & Agentic Systems • Cloud & Security
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Backend+Engineer+(Python%2C+FastAPI%2C+Django%2C+PostgreSQL);Building+RAG+Pipelines+%26+Multi-Agent+AI+Systems;Ex-SDE+Intern+%40+Bluestock+Fintech+(30%25+Latency+Drop);Top+1%25+Young+Turks+%7C+Zscaler+ZTCA+%26+AWS+Certified" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines= Backend+Engineer+(Python%2C+FastAPI%2C+Django%2C+PostgreSQL); Building+RAG+Pipelines+%26+Multi-Agent+AI+Systems;Ex-SDE+Intern+%40+Bluestock+Fintech+(30%25+Latency+Drop);Top+1%25+Young+Turks+%7C+Zscaler+ZTCA+%26+AWS+Certified" alt="Typing SVG" />
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-the--nishant--raj-6366F1?style=for-the-badge&logo=netlify&logoColor=white)](https://the-nishant-raj.netlify.app/)
